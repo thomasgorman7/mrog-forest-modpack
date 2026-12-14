@@ -11,4 +11,4 @@ Twilight Frontier modpack (Minecraft 1.21.1, NeoForge) for my private server. In
 If you already have a Twilight Frontier instance, you can do steps 2-3 on it instead of making a new one (remove its old mods first if the game complains about duplicates).
 
 ## Easiest way (recommended)
-Download `Twilight-Frontier-Instance.zip`, drag it into Prism Launcher (or Add Instance > Import), and press Play. The first launch downloads all mods; every later launch auto-updates them. Keep using this same instance so your minimap data is kept.
+Download `Twilight-Frontier-Instance-v2.zip`, drag it into Prism Launcher (or Add Instance > Import), and press Play. The first launch downloads all mods; every later launch auto-updates them. Keep using this same instance so your minimap data is kept.
