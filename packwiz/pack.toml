@@ -1,0 +1,13 @@
+name = "Twilight Frontier"
+author = "Thomas"
+version = "0.2.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1b6ff631d983438b656f491d1382baf0ea7c30fad6e1b27d5c4ae68e8494831c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
