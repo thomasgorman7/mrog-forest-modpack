@@ -1,12 +1,12 @@
 name = "Twilight Frontier"
 author = "Thomas"
-version = "0.3.0"
+version = "0.3.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1cc41231890823d7ef709fe388133cb18851dc9651a4065818bf46c192a1d957"
+hash = "735a93eb3af16f4e8a5b5e87ed6aee43d7003f8371b4bfbf64798b5cdce2ffd0"
 
 [versions]
 minecraft = "1.21.1"
