@@ -5,6 +5,11 @@ file = "addons/modern-lucky-block-addon.zip"
 hash = "01a717c80e63e86b6135888892496e06b4b060c7e438797fc6d010e8c0c1e409"
 
 [[files]]
+file = "mods/accessories-neoforge-1.1.0-beta.54+1.21.1.pw.toml"
+hash = "5203e6efaa0eee1eafc10b4945195f9e9d7d9e89048877c9f40e4e7d929d96ea"
+metafile = true
+
+[[files]]
 file = "mods/accessories_compat_layer-neoforge-0.1.13+1.21.1.pw.toml"
 hash = "dc47a742abb609cb9b470188b516df359cf166ed8f013db3962ecc0a96625455"
 metafile = true
